@@ -46,7 +46,7 @@ I’m an Informatics Engineering graduate from Telkom University Purwokerto with
 
 ### 🌟 Learning Journey
 
-💻 Deepening backend development skills - Python, Laravel, PHP  
+💻 Deepening Web development skills - Python, Laravel, PHP  
 🔌 Exploring IoT - Device integration, automation, and prototyping  
 🗄️ Database Management - Efficient data storage and retrieval  
 ⚡ Performance Awareness - Writing clean, efficient, and scalable code
@@ -55,14 +55,14 @@ I’m an Informatics Engineering graduate from Telkom University Purwokerto with
 
 ### 🚀 Short Term Goals
 
-- Build more backend and IoT projects to strengthen my skills
+- Build more Web and IoT projects to strengthen my skills
 - Create a comprehensive portfolio showcasing my work
 - Learn new frameworks and tools to expand my capabilities
 - Collaborate with others and contribute to open-source
 
 ### 🌍 Long Term Vision
 
-- Become a proficient Backend & IoT Developer
+- Become a proficient Web & IoT Developer
 - Deepen my expertise in scalable systems and IoT solutions
 - Mentor and share knowledge with others
 - Build impactful technology for real-world problems
