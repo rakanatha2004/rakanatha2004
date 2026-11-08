@@ -10,10 +10,10 @@
 
 ## 💼 Hi there, I'm Muhammad Rakan Atha! 👋
 
-_Backend Developer | IoT Enthusiast | Python & Laravel Developer_
+_Web Developer | IoT Enthusiast | Python & Laravel Developer_
 
-I'm an enthusiastic backend developer and IoT learner, currently studying at **Telkom University Purwokerto**. I have a strong passion for building scalable backend systems and exploring the world of IoT. I enjoy learning new technologies and continuously improving my skills.
-
+Hi, I’m Rakan 👋
+I’m an Informatics Engineering graduate from Telkom University Purwokerto with a focus on web development, especially frontend, plus backend experience with Laravel and PHP. For my undergraduate thesis, I built a web-based student aspiration system that uses IndoBERT for automatic topic classification and sentiment analysis. I also have experience with Python, Flutter, and IoT projects, and I’m currently looking for opportunities to grow as a software developer.
 ---
 
 ## 🛠️ Skills & Tech Stack
