@@ -4,16 +4,12 @@
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+IoT+Enthusiasm;Python+%7C+Laravel+%7C+PHP+%7C+Arduino+IDE;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" alt="Typing SVG" />
-</div>
+<div align="center"> <img src="img/github-header-image.png" alt="Header" width="100%" /> </div> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Junior+Software+Engineer+%7C+Web+Developer;Laravel+%7C+MySQL+%7C+REST+API+%7C+Python+Flask;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" alt="Typing SVG" /> </div> <br/>
+💼 Hi there, I'm Muhammad Rakan Atha! 👋
 
-<br/>
+Junior Software Engineer | Web Developer (Laravel, MySQL, REST API)
 
-## 💼 Hi there, I'm Muhammad Rakan Atha! 👋
-
-_Web Developer | IoT Enthusiast | Python & Laravel Developer_
-
-Hi, I’m Rakan 👋
-I’m an Informatics Engineering graduate from Telkom University Purwokerto with a focus on web development, especially frontend, plus backend experience with Laravel and PHP. For my undergraduate thesis, I built a web-based student aspiration system that uses IndoBERT for automatic topic classification and sentiment analysis. I also have experience with Python, Flutter, and IoT projects, and I’m currently looking for opportunities to grow as a software developer.
+I'm an Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.70/4.00) focused on full-stack web development with Laravel and MySQL. For my undergraduate thesis, I built an end-to-end web-based student aspiration system: a Laravel application connected to a Python Flask service through a REST API and deployed on Google Cloud Platform, using IndoBERT for automatic topic classification (82% accuracy) and sentiment analysis (89% accuracy) on real data. In team projects I most often take the frontend role, and I use Git daily. I'm currently looking for opportunities to grow as a software engineer and web developer.
 ---
 
 ## 🛠️ Skills & Tech Stack
