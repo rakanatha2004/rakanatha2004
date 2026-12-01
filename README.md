@@ -6,7 +6,8 @@ Hi there, I'm Muhammad Rakan Atha!
 _Junior Software Engineer | Web Developer_
 
 I'm an Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.70/4.00) focused on full-stack web development with Laravel and MySQL. For my undergraduate thesis, I built an end-to-end web-based student aspiration system: a Laravel application connected to a Python Flask service through a REST API and deployed on Google Cloud Platform, using IndoBERT for automatic topic classification (82% accuracy) and sentiment analysis (89% accuracy) on real data. In team projects I most often take the frontend role, and I use Git daily. I'm currently looking for opportunities to grow as a software engineer and web developer.
----
+
+<hr/>
 
 ## Skills & Tech Stack
 
