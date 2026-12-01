@@ -1,7 +1,7 @@
 <div align="center"> <img src="img/github-header-image.png" alt="Header" width="100%" /> </div> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Junior+Software+Engineer+%7C+Web+Developer;Laravel+%7C+MySQL+%7C+REST+API+%7C+Python+Flask;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" alt="Typing SVG" /> </div> 
 
 <br/>
-## 💼 Hi there, I'm Muhammad Rakan Atha! 👋
+💼 Hi there, I'm Muhammad Rakan Atha! 👋
 
 _Junior Software Engineer | Web Developer_
 
@@ -20,12 +20,12 @@ I'm an Informatics Engineering graduate from Telkom University Purwokerto (GPA 3
   ![HTML5](https://img.shields.io/badge/HTML5-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
   ![CSS3](https://img.shields.io/badge/CSS3-F98012?style=for-the-badge&logo=moodle&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-372923?style=for-the-badge&logo=dbeaver&logoColor=white)
-  ![Flutter](https://img.shields.io/badge/Flutter-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-  ![Figma](https://img.shields.io/badge/Figma-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-  ![Git](https://img.shields.io/badge/Git-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-  ![Moodle](https://img.shields.io/badge/Moodle-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-  ![VS_Code](https://img.shields.io/badge/VS_Code-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-  ![VS_Code](https://img.shields.io/badge/VS_Code-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=arduino&logoColor=white)
+  ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=arduino&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=arduino&logoColor=white)
+  ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=for-the-badge&logo=arduino&logoColor=white)
+  ![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=arduino&logoColor=white)
+
   
 </div>
 
