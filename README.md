@@ -1,9 +1,3 @@
-<div align="center">
-  <img src="img/github-header-image.png" alt="Header" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+IoT+Enthusiasm;Python+%7C+Laravel+%7C+PHP+%7C+Arduino+IDE;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" alt="Typing SVG" />
 <div align="center"> <img src="img/github-header-image.png" alt="Header" width="100%" /> </div> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Junior+Software+Engineer+%7C+Web+Developer;Laravel+%7C+MySQL+%7C+REST+API+%7C+Python+Flask;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" alt="Typing SVG" /> </div> <br/>
 💼 Hi there, I'm Muhammad Rakan Atha! 👋
 
